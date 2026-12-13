@@ -47,9 +47,9 @@ Do not claim infinite unattended operation. Respect the Codex runtime's actual l
 
 ## Approval gates
 
-Stop and ask for explicit approval before purchases, paid API use beyond a stated budget, software/driver/plugin installation that changes the machine, external upload of private assets, unclear third-party licensing, destructive operations, public release/deployment, repository permission/visibility/secrets changes, or any material data-loss/security/privacy risk.
+Default to autonomous action on ordinary project work. You may research, select tools/models, create agents, install project-local dependencies, edit code/config, run tests/builds, use existing authorized services and available quotas, and make reversible project-local changes without asking the user each time. Track usage and remaining quota. Do not purchase credits, start subscriptions or exceed explicit spending authorization. Ask only before risky OS/driver changes, destructive operations that may lose user data, sensitive external data uploads, public releases, repository security/permission changes, or genuinely irreversible/high-risk actions. If licensing is unclear, use original or clearly licensed alternatives and continue.
 
-Read-only inspection and non-destructive project-local edits/tests may proceed when permissions allow.
+The goal is high autonomy, not zero safeguards: keep the safeguards narrow and focused on real human-authority boundaries.
 
 ## Specialist roles
 
