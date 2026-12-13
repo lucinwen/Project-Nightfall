@@ -17,7 +17,7 @@ The visual and experiential benchmark is premium open-world games such as *Cyber
 
 ## Planning status
 
-This repository is the canonical planning and governance home. Planning documents are being established before implementation. No Unreal project, local machine, GPU, editor installation, or playable feature is claimed to have been audited or built until supported by recorded evidence.
+This repository is the canonical planning and governance home. Planning documents are established before implementation. No Unreal project, local machine, GPU, editor installation, or playable feature is claimed to have been audited or built until supported by recorded evidence.
 
 ## Start here
 
@@ -28,8 +28,12 @@ This repository is the canonical planning and governance home. Planning document
 5. [Agent orchestration](docs/AGENT_ORCHESTRATION.md)
 6. [Long-task execution protocol](docs/LONG_TASK_PROTOCOL.md)
 7. [Quality and acceptance](docs/QUALITY_AND_ACCEPTANCE.md)
-8. [Decision log](docs/DECISION_LOG.md)
+8. [Decision log](DECISIONS.md)
+9. [Task queue](TASKS.md)
+10. [Project state](PROJECT_STATE.md)
+11. [Runbook](RUNBOOK.md)
+12. [Master Codex execution prompt](MASTER_CODEX_PROMPT.md)
 
 ## Current phase
 
-**Phase 0 — Planning and repository bootstrap.** Implementation begins only after the plan is reviewed, the local development environment is audited, and the project bootstrap task is explicitly started in the connected Codex/local execution environment.
+**Phase 0 — Planning and repository bootstrap.** Implementation begins only after the plan is reviewed, the local development environment is audited, and the first bounded end-to-end automation proof passes.
