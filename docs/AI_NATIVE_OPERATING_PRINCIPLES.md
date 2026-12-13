@@ -110,7 +110,7 @@ Every important claim must link to a test, capture, build, source or clearly lab
 
 Maintain durable state, task queue, logs, budgets and checkpoints. Continue through unblocked work while runtime limits allow. Resume from the last verified checkpoint after interruption.
 
-Autonomy does not mean unlimited spending, uncontrolled machine changes or infinite execution. Pause for human approval on material spend, external data upload, licensing uncertainty, destructive actions, public release, security/privacy risk or irreversible scope changes.
+Default to action, not asking. The AI should independently handle ordinary research, tool selection, project-local setup, coding, testing, iteration and reversible workflow changes. Use existing authorized services and available quotas without repeated confirmation, while tracking consumption. Pause only for purchases/subscriptions, spend beyond authorization, sensitive external data transfers, material system/driver changes, destructive data-loss risks, public release, security/privacy risks or genuinely irreversible scope changes. When uncertain about third-party rights, prefer original or clearly licensed alternatives and keep moving.
 
 ## 9. Adaptive documentation
 
