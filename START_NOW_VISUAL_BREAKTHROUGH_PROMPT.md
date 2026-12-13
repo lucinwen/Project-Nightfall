@@ -163,3 +163,10 @@ A successful first run is not "many files created." It is:
 - honest accounting of limitations, costs and unverified claims.
 
 Start now. Prioritize a real, visually ambitious Unreal scene as early as possible while building the autonomous system that will keep improving it.
+
+
+## 12-hour visual breakthrough sprint
+
+Use SPRINTS/12_HOUR_VISUAL_BREAKTHROUGH.md as the execution plan for the first focused production run. Aim for at least 12 hours of productive work only if the actual Codex runtime, local machine and continuation mechanism support it. Verify whether one run can remain active; if not, use supported background/continuation or resumable sessions with durable checkpoints. Do not claim 12 hours elapsed unless measured.
+
+Do not spend the whole run on planning or AI Studio Core infrastructure. Start the real Unreal visual spike as early as safely possible. City Bible, environment audit and core capability analysis may proceed in parallel only where actual parallel execution exists. Prioritize a large coherent city composition, dense high-quality foreground street, varied skyline, vertical infrastructure, lighting/materials, a playable route and one drivable car. Capture actual Unreal runtime screenshots, independently critique them, repair the three most important weaknesses, and preserve the project for continuation. A target to outperform Shikhar is an ambition, not a guaranteed outcome; only claim superiority on dimensions supported by comparable evidence.
