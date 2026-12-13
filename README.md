@@ -15,7 +15,7 @@ The visual and experiential benchmark is premium open-world games such as *Cyber
 - **Project strategy:** clean, independent project. Existing experiments may be evaluated as references or optional integrations, but are not dependencies and must not be modified.
 - **Production approach:** GPT/Codex-led long-running, checkpointed orchestration with specialist workstreams, automated build/test/visual review, and resumable state.
 
-## AI-native operating model
+## AI STUDIO CORE\n\n[AI STUDIO CORE](AI_STUDIO_CORE/README.md) is the adaptive control plane for planning, agent orchestration, tool discovery, memory, evaluation, skill evolution and resumable execution. It discovers and improves the development workflow rather than directly producing game assets.\n\n## AI-native operating model
 
 The human defines the ambition and hard boundaries. GPT/Codex autonomously discovers the creative and technical path, dynamically assembles specialist agents, experiments with tools, builds, evaluates and improves the project. See [AI-native operating principles](docs/AI_NATIVE_OPERATING_PRINCIPLES.md).
 
