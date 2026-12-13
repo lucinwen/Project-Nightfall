@@ -21,6 +21,9 @@ The human defines the ambition and hard boundaries. GPT/Codex autonomously disco
 
 ## Start here
 
+**To begin the first real production run, use [START_NOW_VISUAL_BREAKTHROUGH_PROMPT.md](START_NOW_VISUAL_BREAKTHROUGH_PROMPT.md) in local Codex.** It prioritizes an actual Unreal visual spike early, while the City Bible and AI STUDIO CORE evolve in parallel where supported.
+
+
 1. [Project charter](docs/PROJECT_CHARTER.md)
 2. [Product requirements](docs/PRODUCT_REQUIREMENTS.md)
 3. [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
