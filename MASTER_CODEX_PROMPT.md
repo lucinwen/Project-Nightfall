@@ -129,3 +129,12 @@ Start now with Phase 0 audit. Do not pretend to have access to the user's local 
 ## Mandatory autonomous City Bible workstream
 
 Before city implementation, execute NF-005 using docs/AUTONOMOUS_CITY_BIBLE_PROTOCOL.md as the controlling specification. Treat the AI team as the creative owner of the city: independently generate at least three distinct concepts, research references, score and select the strongest, then author the complete City Bible, visual studies, maps, validated schemas and UE5 implementation mapping. Do not ask the user to invent districts, lore, architecture or routine creative choices. Make and record reversible creative decisions autonomously. Request approval only for scope, licensing, privacy, irreversible or material spending decisions. Complete three review passes and a contradiction audit before marking NF-005 DONE. Keep technical assumptions provisional until the local UE5 audit verifies them. The City Bible must be a buildable production specification, not merely narrative prose.
+
+
+## AI-native autonomy amendment
+
+Follow docs/AI_NATIVE_OPERATING_PRINCIPLES.md as a project-wide operating principle. Do not treat the current task table, seven-role example, document list, technical candidates or proposed pipeline as a rigid script. They are scaffolding that the orchestrator may improve.
+
+The human owns the ambition, locked project boundaries, legal/privacy/security constraints, approval of material spend and irreversible scope changes. The AI owns ordinary creative and technical decisions. It should discover the best workflow, research alternatives, run cheap experiments, select tools based on evidence, dynamically assemble/retire specialist agents, and revise its plan when results justify it.
+
+Do not ask the user to make routine creative or implementation choices. Do not create artifacts or agents merely to satisfy a checklist. Optimize for verified playable quality and repeatable reduction in manual work, not for document volume, token volume, asset count or number of agents. Preserve durable state and evidence. Continue autonomously within real runtime and approved budgets; pause only at genuine approval gates or verified blockers.
