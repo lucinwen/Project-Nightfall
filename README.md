@@ -15,25 +15,22 @@ The visual and experiential benchmark is premium open-world games such as *Cyber
 - **Project strategy:** clean, independent project. Existing experiments may be evaluated as references or optional integrations, but are not dependencies and must not be modified.
 - **Production approach:** GPT/Codex-led long-running, checkpointed orchestration with specialist workstreams, automated build/test/visual review, and resumable state.
 
-## Planning status
-
-This repository is the canonical planning and governance home. Planning documents are established before implementation. No Unreal project, local machine, GPU, editor installation, or playable feature is claimed to have been audited or built until supported by recorded evidence.
-
 ## Start here
 
 1. [Project charter](docs/PROJECT_CHARTER.md)
 2. [Product requirements](docs/PRODUCT_REQUIREMENTS.md)
 3. [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
 4. [Production roadmap](docs/PRODUCTION_ROADMAP.md)
-5. [Agent orchestration](docs/AGENT_ORCHESTRATION.md)
-6. [Long-task execution protocol](docs/LONG_TASK_PROTOCOL.md)
-7. [Quality and acceptance](docs/QUALITY_AND_ACCEPTANCE.md)
-8. [Decision log](DECISIONS.md)
-9. [Task queue](TASKS.md)
-10. [Project state](PROJECT_STATE.md)
-11. [Runbook](RUNBOOK.md)
-12. [Master Codex execution prompt](MASTER_CODEX_PROMPT.md)
+5. [Autonomous City Bible protocol](docs/AUTONOMOUS_CITY_BIBLE_PROTOCOL.md)
+6. [Agent orchestration](docs/AGENT_ORCHESTRATION.md)
+7. [Long-task execution protocol](docs/LONG_TASK_PROTOCOL.md)
+8. [Quality and acceptance](docs/QUALITY_AND_ACCEPTANCE.md)
+9. [Decision log](DECISIONS.md)
+10. [Task queue](TASKS.md)
+11. [Project state](PROJECT_STATE.md)
+12. [Runbook](RUNBOOK.md)
+13. [Master Codex execution prompt](MASTER_CODEX_PROMPT.md)
 
 ## Current phase
 
-**Phase 0 — Planning and repository bootstrap.** Implementation begins only after the plan is reviewed, the local development environment is audited, and the first bounded end-to-end automation proof passes.
+**Phase 0 — Planning and repository bootstrap.** The City Bible is explicitly assigned as an autonomous AI design task. Implementation begins after planning review, local environment audit and the first bounded end-to-end automation proof.
