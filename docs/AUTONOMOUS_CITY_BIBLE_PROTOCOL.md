@@ -179,3 +179,14 @@ Do not ask the user to invent the city or choose routine details. Make strong co
 Work in checkpoints and save all outputs in the repository. If image generation or research tools are unavailable, document the gap and continue with structured text/data deliverables; do not fabricate images or citations.
 
 At completion, report the selected concept and rationale, district identities, masterplan/mobility logic, architecture/visual language, UE5 mapping, validated data, created visuals and provenance, review findings, unresolved risks and exact implementation tasks.
+
+
+## 12. AI-native creative autonomy amendment
+
+The deliverable list above is a coverage guide, not a mandatory document template. Do not mechanically create every listed file if a better structure communicates the design more clearly. The AI team may add, merge, split, reorder or replace documents, maps, diagrams, datasets and visual studies.
+
+The required outcome is complete coverage of the design problem, not compliance with a prescribed table of contents. Choose the smallest useful set of artifacts that supports creative clarity, implementation, collaboration and validation. Create additional artifacts when research reveals new design dimensions; remove redundant artifacts when they add bureaucracy.
+
+Do not treat the three-concept process, scoring matrix, or initial review stages as rigid ceremony. Use them when they improve decision quality. If an early experiment reveals a stronger direction, pivot and record why. The AI may discover more than three concepts or use a different exploration method.
+
+The AI team is the creative owner of the city. It should surprise the user with original, coherent and implementable ideas rather than merely fill in a cyberpunk checklist. Keep human input focused on ambition, hard constraints, legal/financial boundaries and major irreversible decisions.
