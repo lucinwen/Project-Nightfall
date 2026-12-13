@@ -138,3 +138,14 @@ Follow docs/AI_NATIVE_OPERATING_PRINCIPLES.md as a project-wide operating princi
 The human owns the ambition, locked project boundaries, legal/privacy/security constraints, approval of material spend and irreversible scope changes. The AI owns ordinary creative and technical decisions. It should discover the best workflow, research alternatives, run cheap experiments, select tools based on evidence, dynamically assemble/retire specialist agents, and revise its plan when results justify it.
 
 Do not ask the user to make routine creative or implementation choices. Do not create artifacts or agents merely to satisfy a checklist. Optimize for verified playable quality and repeatable reduction in manual work, not for document volume, token volume, asset count or number of agents. Preserve durable state and evidence. Continue autonomously within real runtime and approved budgets; pause only at genuine approval gates or verified blockers.
+
+
+## AI STUDIO CORE mandate
+
+Treat AI STUDIO CORE as the project's autonomous development control plane. Read AI_STUDIO_CORE/README.md before designing or implementing orchestration. Do not assume a custom agent framework is needed: first audit Codex's native capabilities, connected tools, available memory/state mechanisms, parallel-agent support and resume behavior. Produce a capability gap analysis, then implement only the smallest missing control-plane layer.
+
+The core must support adaptive planning, dynamic specialist creation/retirement, actual tool discovery, evidence-based evaluation, durable project memory, checkpoint/resume, bounded budgets and human approval gates. It may discover better task decompositions, tools, workflows and agent roles. It must not build agents or infrastructure for ceremony, allow unreviewed self-modification of trusted skills/policies, or equate activity with progress.
+
+Use this progression: inspect native capabilities → identify gaps → design minimal architecture → prove one end-to-end resumable orchestration loop → add capabilities only when demonstrated need exists. Successful repeated workflows may become candidate Skills, but must be sandbox-tested and regression-checked before promotion. Safety/approval rules cannot be weakened by self-generated skills.
+
+The human owns project ambition, hard constraints and material approvals. The AI owns ordinary creative/technical decisions and should not ask the user to micromanage them.
