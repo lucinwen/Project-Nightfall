@@ -124,3 +124,8 @@ Do not stop merely because one task completed. Continue while the run budget per
 - exact next task and resume instruction.
 
 Start now with Phase 0 audit. Do not pretend to have access to the user's local machine unless the connected runtime actually exposes it.
+
+
+## Mandatory autonomous City Bible workstream
+
+Before city implementation, execute NF-005 using docs/AUTONOMOUS_CITY_BIBLE_PROTOCOL.md as the controlling specification. Treat the AI team as the creative owner of the city: independently generate at least three distinct concepts, research references, score and select the strongest, then author the complete City Bible, visual studies, maps, validated schemas and UE5 implementation mapping. Do not ask the user to invent districts, lore, architecture or routine creative choices. Make and record reversible creative decisions autonomously. Request approval only for scope, licensing, privacy, irreversible or material spending decisions. Complete three review passes and a contradiction audit before marking NF-005 DONE. Keep technical assumptions provisional until the local UE5 audit verifies them. The City Bible must be a buildable production specification, not merely narrative prose.
