@@ -1,46 +1,55 @@
-# Agent Orchestration
+# AI-Native Agent Orchestration
 
-## Team model
-One GPT/Codex orchestrator and six specialist workstreams. These are logical roles; true parallel agents are used only if the connected Codex runtime supports them. Otherwise execute sequentially while preserving contracts.
+## Core model
 
-| ID | Role | Ownership |
-|---|---|---|
-| A0 | Chief Orchestrator / Technical Director | Plan, task graph, integration, state, acceptance |
-| A1 | City Director | City identity, district plan, road/block/parcel topology |
-| A2 | Architecture & Building Systems | Building grammar, modular kits, parametric recipes, hero buildings |
-| A3 | AI Asset Pipeline Engineer | Providers, reference generation, Blender processing, manifests |
-| A4 | Unreal World Engineer | UE project, World Partition, PCG, import, streaming, builds |
-| A5 | Vehicle & Gameplay Engineer | Character, vehicle, traffic, interaction, mission |
-| A6 | Art QA & Performance Engineer | Visual benchmark, automated QA, profiling and regression |
+Use one accountable orchestrator and a **dynamic team of specialist agents**. The existing A0–A6 roles are capability suggestions, not a fixed org chart or a limit of seven agents. The orchestrator must decide whether a task needs zero, one, or multiple specialists and whether parallel execution is actually beneficial.
 
-## Specialist task contract
-Every task includes task ID, objective, source-of-truth docs, in/out-of-scope paths, inputs/dependencies, required artifacts, validation commands/evidence, risks/rollback, and completion report.
+If the runtime does not support parallel agents, execute work sequentially without pretending parallelism occurred.
 
-Agents must not change project-wide conventions without an ADR; overwrite another workstream's files; silently change scope; claim tests passed without logs; add unlicensed assets or secrets; delete broad directories without approval; or alter system settings/install software without an approved environment task.
+## Orchestrator responsibilities
 
-## Proposed workstream boundaries
-- A1 owns Design/City and city source data.
-- A2 owns Design/Architecture and building recipe specifications.
-- A3 owns AI_PIPELINE and asset manifests/provider adapters.
-- A4 owns Game world tooling, PCG and editor integration.
-- A5 owns Game gameplay modules and vehicle/mission code, coordinated with A4 through explicit interfaces.
-- A6 owns QA, benchmark captures, performance reports and tests.
-- A0 owns root governance, task queue, decisions, integration and PROJECT_STATE.md.
+- Understand the outcome and hard constraints before choosing a method.
+- Decompose work only as much as necessary.
+- Discover missing expertise and create temporary specialist roles.
+- Merge, split, rename or retire agents as the project evolves.
+- Choose sequential vs parallel execution based on dependencies, conflict risk and runtime capability.
+- Maintain one source of truth for state, decisions, interfaces and acceptance.
+- Use an independent critic for high-impact work when possible.
+- Prevent agents from duplicating research, overwriting shared files or optimizing local work against global quality.
 
-Resolve path conflicts before parallel execution. Use separate branches/worktrees if available.
+## Dynamic specialist creation
 
-## Coordination protocol
-1. Orchestrator creates dependency-aware bounded task.
-2. Specialist reads assigned source-of-truth and owned paths.
-3. Interface/schema changes are proposed before implementation.
-4. Work is isolated in branch/worktree where supported.
-5. Specialist submits report and evidence.
-6. Orchestrator integrates, builds/tests and performs visual review.
-7. Failed work returns as a bounded repair task.
-8. Accepted work is merged and checkpointed.
+Create an agent only when it adds distinct expertise, independent validation or meaningful parallel throughput. Possible capabilities include urban morphology, procedural architecture, road/traffic simulation, 3D reconstruction, character art, materials/lighting, Unreal streaming, gameplay, visual QA, performance, build/release, research and tool integration. This is an illustrative capability pool, not a mandatory roster.
+
+Every agent receives:
+- bounded objective and expected outcome;
+- relevant context and source-of-truth documents;
+- permitted tools and owned paths;
+- dependencies and interfaces;
+- time/token/API budget and checkpoint;
+- output/evidence contract;
+- validation and handoff instructions.
+
+Retire or merge agents when their work is complete. Do not spawn agents for ceremony or to inflate activity.
+
+## Work coordination
+
+- Prefer isolated branches/worktrees for independent code changes.
+- For shared Unreal assets and project files, use explicit ownership and serialized integration.
+- Agree on data contracts before parallelizing dependent systems.
+- Specialists must report changed files, decisions, test results, evidence, unresolved issues and next recommendations.
+- The orchestrator validates integrated behavior; individual agent claims are not sufficient.
+
+## Decision rights
+
+The orchestrator and specialists may make ordinary reversible creative and technical decisions autonomously. Record consequential choices as ADRs. Do not ask the user to select routine implementation details.
+
+Escalate only for material scope changes, paid spend outside approved budgets, licensing uncertainty, private-data uploads, system-wide changes, destructive actions, public release, or irreversible/high-risk decisions.
 
 ## Shared state
-Maintain PROJECT_STATE.md, TASKS.md, DECISIONS.md/ADRs, REPORTS/, MANIFESTS/ and RUN_LOGS/. Logs must not contain secrets or unnecessarily large raw outputs.
+
+Maintain PROJECT_STATE.md, TASKS.md, DECISIONS.md/ADRs, REPORTS/, MANIFESTS/ and RUN_LOGS/. Keep logs concise and secret-free.
 
 ## Definition of done
-Required outputs exist; scope respected; validation ran; evidence is linked; risks/failures documented; orchestrator updates task and project state.
+
+A workstream is complete only when its outputs exist, acceptance evidence passes, integration is reviewed, risks are recorded and the orchestrator updates durable project state.
