@@ -15,21 +15,26 @@ The visual and experiential benchmark is premium open-world games such as *Cyber
 - **Project strategy:** clean, independent project. Existing experiments may be evaluated as references or optional integrations, but are not dependencies and must not be modified.
 - **Production approach:** GPT/Codex-led long-running, checkpointed orchestration with specialist workstreams, automated build/test/visual review, and resumable state.
 
+## AI-native operating model
+
+The human defines the ambition and hard boundaries. GPT/Codex autonomously discovers the creative and technical path, dynamically assembles specialist agents, experiments with tools, builds, evaluates and improves the project. See [AI-native operating principles](docs/AI_NATIVE_OPERATING_PRINCIPLES.md).
+
 ## Start here
 
 1. [Project charter](docs/PROJECT_CHARTER.md)
 2. [Product requirements](docs/PRODUCT_REQUIREMENTS.md)
 3. [Technical architecture](docs/TECHNICAL_ARCHITECTURE.md)
 4. [Production roadmap](docs/PRODUCTION_ROADMAP.md)
-5. [Autonomous City Bible protocol](docs/AUTONOMOUS_CITY_BIBLE_PROTOCOL.md)
-6. [Agent orchestration](docs/AGENT_ORCHESTRATION.md)
-7. [Long-task execution protocol](docs/LONG_TASK_PROTOCOL.md)
-8. [Quality and acceptance](docs/QUALITY_AND_ACCEPTANCE.md)
-9. [Decision log](DECISIONS.md)
-10. [Task queue](TASKS.md)
-11. [Project state](PROJECT_STATE.md)
-12. [Runbook](RUNBOOK.md)
-13. [Master Codex execution prompt](MASTER_CODEX_PROMPT.md)
+5. [AI-native operating principles](docs/AI_NATIVE_OPERATING_PRINCIPLES.md)
+6. [Autonomous City Bible protocol](docs/AUTONOMOUS_CITY_BIBLE_PROTOCOL.md)
+7. [Agent orchestration](docs/AGENT_ORCHESTRATION.md)
+8. [Long-task execution protocol](docs/LONG_TASK_PROTOCOL.md)
+9. [Quality and acceptance](docs/QUALITY_AND_ACCEPTANCE.md)
+10. [Decision log](DECISIONS.md)
+11. [Task queue](TASKS.md)
+12. [Project state](PROJECT_STATE.md)
+13. [Runbook](RUNBOOK.md)
+14. [Master Codex execution prompt](MASTER_CODEX_PROMPT.md)
 
 ## Current phase
 
