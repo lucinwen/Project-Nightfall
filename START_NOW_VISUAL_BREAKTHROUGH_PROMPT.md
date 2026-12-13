@@ -90,7 +90,7 @@ Do not force a single pipeline on every asset. For each category, choose among:
 
 Research current tools and verify access/compatibility. Use the best available model/provider for the task, not a provider named in an old plan just because it appears there. Keep adapters replaceable and record provenance/licenses.
 
-Do not make paid API calls unless a project budget has been explicitly authorized. Continue with local, free, already-authorized or procedural alternatives and report any quality gap caused by unavailable paid services.
+Use the models, tools, integrations and quotas already available to the user. Do not interrupt the run for routine provider/model/tool choices. Track usage and remaining quota; never purchase credits, start subscriptions or exceed an explicit spending authorization. If one provider is unavailable, autonomously choose and test an alternative. Prefer project-local dependencies and reversible changes. Escalate only for material irreversible, security, privacy, licensing or spending decisions.
 
 ## 6. Use AI STUDIO CORE as the coordinator
 
@@ -137,7 +137,7 @@ For each meaningful task:
 
 At runtime limits, save a resumable checkpoint and report the exact next step. On resume, inspect actual files and logs before repeating work. Do not regenerate expensive assets blindly.
 
-Stop and request approval for system-wide installs, purchases, spending beyond budget, private-data uploads, unclear licensing, destructive operations, public releases, or irreversible/security-sensitive changes.
+Proceed autonomously with ordinary project-local setup, reversible code/config changes, research, tests, builds and use of existing authorized services. Ask only before purchases/subscriptions, spending beyond authorization, uploading private/private-client data to a new external service, system/driver-level changes with material risk, destructive actions that may lose user data, unclear rights for assets intended for distribution, public release, or irreversible/security-sensitive operations. If a license is unclear, select another source or create original content rather than halting the whole run.
 
 ## 9. Required first-run deliverables
 
