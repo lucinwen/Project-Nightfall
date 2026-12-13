@@ -34,3 +34,8 @@
 - Status: Accepted
 - Decision: This repository stores canonical plans, decisions, task queue, agent contracts, execution protocol, reports and later project source.
 - Rationale: Do not leave critical requirements only in chat history.
+
+## D-008 — AI STUDIO CORE as adaptive control plane
+- Status: Accepted
+- Decision: Build AI STUDIO CORE as a thin, adaptive control plane that improves how GPT/Codex plans, discovers tools, delegates specialist work, evaluates outcomes, preserves knowledge and resumes tasks. Audit native Codex capabilities first and implement only demonstrated gaps.
+- Rationale: Avoid duplicating existing platform capabilities or overengineering a rigid agent framework. Optimize for verified progress, not agent count or infrastructure volume.
