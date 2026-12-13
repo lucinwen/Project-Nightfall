@@ -11,9 +11,10 @@ The sprint must produce a real Unreal project/scene and in-engine evidence where
 - Target elapsed effort: at least 12 hours of productive execution if the Codex runtime and machine remain available.
 - Do not assume a single Codex invocation can remain alive for 12 hours. Verify runtime limits and use supported background/continuation mechanisms or resumable sessions.
 - Checkpoint frequently and persist state to Git/local run logs.
-- No paid model/API usage unless a specific budget is authorized.
-- No system-wide installs or destructive operations without approval.
-- If blocked by a tool or environment issue, diagnose, use a safe alternative, and record the quality impact.
+- Use the models, tools, integrations and quotas already available to the user; do not stop to ask about routine tool selection.
+- Track usage and remaining quota. Never purchase credits, start subscriptions or exceed an explicit spending authorization.
+- Prefer project-local dependencies and reversible changes. Avoid driver/OS-level changes; ask only when an action could materially damage data, security or the machine.
+- If blocked by a tool or environment issue, autonomously diagnose, research alternatives, prototype a workaround and record the quality impact. Escalate only when no safe path remains.
 - Do not spend the whole sprint on planning, framework construction or City Bible prose. Start the actual UE5 visual spike as soon as a safe path exists.
 
 ## Suggested adaptive time allocation
