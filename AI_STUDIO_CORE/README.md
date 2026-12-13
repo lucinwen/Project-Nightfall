@@ -39,7 +39,7 @@ It is a coordinator and learning system, not another fixed specialist agent.
 4. **Outcome-oriented.** Optimize verified city quality, playable behavior, reliability and reduced manual effort—not agent count, token volume or task throughput alone.
 5. **Durable state.** Every meaningful run can resume from a verified checkpoint.
 6. **Evidence-led learning.** Only validated results become reusable knowledge or skills.
-7. **Safe autonomy.** Human approval remains for material spending, private-data uploads, system-wide changes, destructive operations, unclear licensing, public releases and irreversible decisions.
+7. **Action-first autonomy.** Proceed independently on normal project work and use already available tools/quotas. Escalate only for purchases or spend beyond authorization, sensitive data transfers, risky system-level changes, destructive data-loss operations, public release, security/privacy risks or irreversible decisions. If a license is unclear, choose an original or clearly licensed alternative and continue.
 8. **Reversible experimentation.** Try new approaches in isolated branches/worktrees or sandboxes; promote only after tests and review.
 9. **Transparent operation.** Record decisions, tool calls at useful granularity, artifacts, costs where measurable, failures and provenance.
 10. **Graceful degradation.** If parallel agents, an API, a model or an automation bridge is unavailable, adapt and continue sequentially where possible.
