@@ -1,52 +1,53 @@
-# Long-Task Execution Protocol
+# Long-Task Execution Protocol — AI-Native
 
 ## Objective
-Run Nightfall as a long multi-stage GPT/Codex engineering task with minimal repeated user prompting. It must make measurable progress, persist state, resume after interruption and stop safely at defined gates.
 
-A chat prompt cannot guarantee infinite unattended execution. Autonomy depends on the connected Codex runtime, local permissions, tools, model/runtime limits, network/API availability and user-configured budgets. Design for durable continuation, not an assumed immortal process.
+Run Nightfall as a persistent, resumable, GPT/Codex-led engineering effort. The AI should discover the path, not merely follow a fully prewritten sequence. It must continue making verified progress while runtime and approved budgets permit.
 
-## Execution loop
-1. Read all governance documents.
-2. Read PROJECT_STATE.md and TASKS.md.
-3. Select highest-priority unblocked task.
-4. Confirm task budget, time limit, retry limit and allowed tools.
-5. Create run record and checkpoint.
-6. Execute bounded task or delegate to specialists.
-7. Run validation and collect evidence.
-8. Update task status and project state.
-9. Commit coherent validated work.
-10. Continue while within run budget.
-11. At gate, blocker, unsafe operation or budget limit, save state and stop with concise report.
+A chat prompt cannot guarantee infinite unattended execution. Actual autonomy depends on runtime limits, local permissions, tools, model availability, network access and budgets. Design for reliable continuation after interruption.
 
-## Required durable files
-- PROJECT_STATE.md: phase, checkpoint, active task, blockers, next action.
-- TASKS.md: prioritized task graph, dependencies, status, owner, acceptance.
-- RUNBOOK.md: startup/resume instructions.
-- DECISIONS.md: links to locked decisions and ADRs.
-- RUN_LOGS/: concise append-only session records.
-- REPORTS/: audit, build, QA and performance reports.
+## Adaptive execution loop
 
-Never rely on chat history as the only memory of progress.
+1. Read project principles, current state, decisions and task queue.
+2. Understand the intended outcome and non-negotiable constraints.
+3. Inspect the actual project and environment; do not assume.
+4. Identify the most valuable next problem, including missing research or tooling.
+5. Decide whether to create specialist agents and whether parallel work is supported.
+6. Research and compare approaches when the decision is consequential.
+7. Run the smallest useful proof of concept before committing to costly or broad implementation.
+8. Execute, validate and independently critique the result.
+9. Improve or change approach if evidence is weak.
+10. Persist artifacts, decisions, tests, logs and next actions.
+11. Continue with the next valuable task while within runtime and budget limits.
+
+The AI may add, remove, reorder or replace tasks. Keep the task queue useful, not sacred. Preserve traceability when changing direction.
+
+## Durable state
+
+Maintain PROJECT_STATE.md, TASKS.md, DECISIONS.md/ADRs, RUNBOOK.md, REPORTS/, RUN_LOGS/ and MANIFESTS/ as needed. Add new state artifacts only when they materially help recovery or coordination. Do not rely on chat history as the only memory.
 
 ## Task lifecycle
-PLANNED → READY → RUNNING → VALIDATING → DONE.
-Exception states: BLOCKED, NEEDS_APPROVAL, FAILED_RETRYABLE, FAILED_FINAL.
 
-Each task has stable ID, goal/context, dependencies, allowed paths/tools, time/model/API budget, retry policy, artifacts, validation commands, acceptance checklist and recovery procedure.
+Use PLANNED, READY, RUNNING, VALIDATING, DONE and exception states such as BLOCKED, NEEDS_APPROVAL, FAILED_RETRYABLE and FAILED_FINAL. A task must have an objective, dependencies, permitted scope, budget, validation and recovery information. Task granularity is adaptive.
 
-## Autonomy policy
-Can proceed when permissions allow: read project files, inspect repo, edit project files, run non-destructive formatting/lint/tests/builds, generate assets with approved providers within budget, capture screenshots, write reports, retry transient failures within limits, and commit validated changes on a project branch.
+## Autonomy and approval
 
-Must stop for approval: purchases or spend beyond explicit budget; subscriptions/quota upgrades; installing software/drivers/plugins/system dependencies; destructive operations outside project or broad deletion; uploading private data to external providers; unclear licenses; public release/deployment; repository visibility/secrets/permissions/branch protection changes; material security/privacy/data-loss risk.
+Proceed autonomously on reversible project-local research, design, code, tests, builds and approved generation within budgets.
 
-## Budgets and checkpoints
-Set after environment audit: max wall-clock per run, model/tool calls, daily and milestone spend, concurrent agents, retries, generation batch size, disk reserve and stop conditions. Checkpoint after meaningful tasks, before expensive generation, after builds, after integration and before risky operations.
+Ask for approval before spending beyond explicit limits, purchases/subscriptions, system-wide installs or changes, private-data uploads, unclear licenses, destructive actions, public release, repository permission/security changes or irreversible/high-risk operations.
 
-## Recovery
-Preserve logs/intermediate artifacts. Do not repeat expensive generation blindly. Validate existing outputs before regenerating. Retry only transient errors with bounded backoff. After repeated failure mark blocked/failed and document cause/alternatives. Resume from last verified checkpoint. Never mark unverified work complete.
+## Budgeting and checkpoints
+
+After environment audit, set run duration, tool/model call limits, paid usage caps, concurrency, retries, batch size and disk reserve. If paid budget is not defined, do not initiate paid generation. Checkpoint before expensive operations, after meaningful milestones and before risky actions.
+
+## Recovery and adaptation
+
+Validate existing outputs before repeating expensive work. Retry transient errors within limits. If a method repeatedly fails, diagnose root cause and compare alternatives rather than retrying indefinitely. Resume from the last verified checkpoint.
 
 ## Quality-driven continuation
-Do not advance merely because files were generated. Acceptance criteria must pass. If visual quality fails, create focused repair tasks and preserve comparisons. Prefer fixing recipes/systems over manually patching many repeated outputs.
+
+Do not equate activity with progress. Evaluate actual city quality, coherence, traversal, gameplay, performance, reproducibility and reduction in manual effort. Use independent critique for major outcomes. Create repair tasks when evidence fails.
 
 ## End-of-run report
-Include run ID, branch/commit, tasks/status, changed files/artifacts, tests/builds/results, visual/performance evidence, model/API usage/cost if known, blockers/approvals, risks, exact next task and resume instruction.
+
+Report run ID, branch/commit, verified progress, changed artifacts, tests/builds, visual/performance evidence, usage/cost if available, blockers/approvals, decisions changed and exact resume point.
