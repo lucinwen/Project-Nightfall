@@ -19,6 +19,10 @@ The visual and experiential benchmark is premium open-world games such as *Cyber
 
 The human defines the ambition and hard boundaries. GPT/Codex autonomously discovers the creative and technical path, dynamically assembles specialist agents, experiments with tools, builds, evaluates and improves the project. See [AI-native operating principles](docs/AI_NATIVE_OPERATING_PRINCIPLES.md).
 
+## First production sprint
+
+Start with [START_NOW_VISUAL_BREAKTHROUGH_PROMPT.md](START_NOW_VISUAL_BREAKTHROUGH_PROMPT.md) and follow the [12-hour Visual Breakthrough Sprint](SPRINTS/12_HOUR_VISUAL_BREAKTHROUGH.md). The duration is a target execution budget subject to actual runtime support, not a guarantee of completion.
+
 ## Start here
 
 **To begin the first real production run, use [START_NOW_VISUAL_BREAKTHROUGH_PROMPT.md](START_NOW_VISUAL_BREAKTHROUGH_PROMPT.md) in local Codex.** It prioritizes an actual Unreal visual spike early, while the City Bible and AI STUDIO CORE evolve in parallel where supported.
